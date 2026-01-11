@@ -1,0 +1,16 @@
+{
+  "name": "Ascent: Kardashev Roadmap",
+  "short_name": "Ascent",
+  "description": "Educating humanity on the path to Type I civilization.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#06b6d4",
+  "icons": [
+    {
+      "src": "/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
